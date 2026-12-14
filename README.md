@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I'm Siam Hossain
 
-<!--
-**MDSIAMHOSSAINBDONLY/MDSIAMHOSSAINBDONLY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie Android developer from Bangladesh 🇧🇩 — building apps and tools under **DevDuoStudio**.
 
-Here are some ideas to get you started:
+## 🚀 What I'm building
+- 🎮 **FF Clicker** — floating HUD auto-tap overlay for Android gamers
+- 🔊 **Volume Button Fix** — on-screen volume button for phones with broken hardware keys
+- 🛒 **Ponnopolli** — my online store with Bangla checkout and area-based delivery
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech I work with
+Kotlin • Jetpack Compose • Android Studio • PHP • Supabase • Cloudflare Pages
+
+## 🌐 Find me
+- Website: https://devduostudio.pages.dev
