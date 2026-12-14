@@ -11,4 +11,4 @@ Indie Android developer from Bangladesh 🇧🇩 — building apps and tools und
 Kotlin • Jetpack Compose • Android Studio • PHP • Supabase • Cloudflare Pages
 
 ## 🌐 Find me
-- Website: https://devduostudio.pages.dev
+- Website: https://devduostudio.rf.gd/
